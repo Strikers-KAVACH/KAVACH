@@ -4,8 +4,8 @@ import json
 import random
 import time
 
-first_names = ["Aarav", "Priya", "Rohan", "Ananya", "Vikram", "Neha", "Rahul", "Aditi", "Himanshu", "Ishaan"]
-last_names = ["Sharma", "Verma", "Gupta", "Singh", "Kumar", "Patel", "Reddy", "Joshi", "Raitani"]
+first_names = ["Aarav", "Priya","Ayan","Rohan", "Ananya", "Vikram", "Neha", "Rahul", "Aditi", "Himanshu", "Ishaan","Meera", "Karan", "Sanya", "Aditya", "Riya", "Arjun", "Sakshi", "Kabir", "Isha", "Devansh"]
+last_names = ["Sharma", "Verma", "Gupta", "Singh", "Kumar", "Patel", "Reddy", "Joshi", "Raitani", "Chopra", "Mehta", "Kapoor", "Bhatia", "Malhotra", "Chawla", "Agarwal", "Saxena", "Nair", "Bose", "Chatterjee"]
 
 # Generate 500 students, and permanently assign 15% of them as hardcore cheaters
 STUDENTS = [
